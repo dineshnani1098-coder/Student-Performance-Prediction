@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+# Dataset (exclude until redistribution terms are verified)
+data/student-mat.csv
