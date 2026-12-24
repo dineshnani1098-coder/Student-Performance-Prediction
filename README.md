@@ -175,4 +175,6 @@ Machine Learning Project | 2026
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+⭐ If you find this project interesting, consider giving the repository a star!⭐
+
+
