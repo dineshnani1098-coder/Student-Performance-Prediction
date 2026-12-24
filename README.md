@@ -87,7 +87,6 @@ The final model performs better than the baseline model.
 
 ## 📁 Project Structure
 
-```text
 Student-Performance-Prediction/
 │
 ├── app.py
@@ -110,47 +109,34 @@ Student-Performance-Prediction/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-```
 
 ## 💻 Installation and Setup
 
 ### 1. Clone the repository
 
-```bash
 git clone https://github.com/dineshnani1098-coder/Student-Performance-Prediction.git
-```
 
 ### 2. Navigate to the project folder
 
-```bash
 cd Student-Performance-Prediction
-```
 
 ### 3. Create a virtual environment
 
-```bash
 python -m venv .venv
-```
 
 ### 4. Activate the virtual environment
 
 For Windows:
 
-```bash
 .venv\Scripts\activate
-```
 
 ### 5. Install dependencies
 
-```bash
 pip install -r requirements.txt
-```
 
 ### 6. Run the Streamlit application
 
-```bash
 streamlit run app.py
-```
 
 The application will open in your browser.
 
@@ -160,9 +146,7 @@ The original dataset CSV is not included in this repository.
 
 To run the training scripts, obtain the UCI Student Performance dataset and place the mathematics CSV file at:
 
-```text
 data/student-mat.csv
-```
 
 The saved model files are included, so you can run the application without retraining the model.
 
