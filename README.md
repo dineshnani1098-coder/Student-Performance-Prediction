@@ -2,27 +2,27 @@
 
 A Machine Learning project that predicts students' final mathematics grades using personal, family, educational, and lifestyle information.
 
-Built using **Python, Scikit-learn, Random Forest Regression, and Streamlit**.
+**Built with Python, Scikit-learn, Random Forest Regression and Streamlit.**
 
 ## 🚀 Project Overview
 
-This project predicts a student's final mathematics grade (G3) based on 30 input features.
+This project predicts students' final mathematics grades (G3) using 30 input features.
 
-The model deliberately excludes the previous examination grades (G1 and G2), allowing predictions without relying on earlier exam results.
+Previous examination grades (G1 and G2) are excluded from model inputs to predict student performance without relying on earlier exam results.
 
-## ✨ Application Screenshots
+## 🖥️ Application Screenshots
 
 ### Home Page
 ![Home Page](screenshots/home.png)
 
-### Student Prediction
-![Prediction Page](screenshots/prediction.png)
+### Student Grade Prediction
+![Prediction](screenshots/prediction.png)
 
 ### Model Performance Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
 ### Prediction History
-![Prediction History](screenshots/history.png)
+![History](screenshots/history.png)
 
 ## 📊 Dataset Information
 
@@ -33,7 +33,7 @@ The model deliberately excludes the previous examination grades (G1 and G2), all
 - Input Features: 30
 - Target Variable: G3 (Final Grade)
 
-**Note:** G1 and G2 are excluded from model training to avoid using previous examination grades as input features.
+G1 and G2 are excluded from model inputs.
 
 ## 🛠️ Technologies Used
 
@@ -64,8 +64,6 @@ The model deliberately excludes the previous examination grades (G1 and G2), all
 
 **Algorithm:** Random Forest Regressor
 
-The final model uses a Scikit-learn preprocessing pipeline.
-
 | Evaluation Metric | Result |
 |---|---:|
 | Cross-Validation MAE | 2.9676 |
@@ -75,12 +73,12 @@ The final model uses a Scikit-learn preprocessing pipeline.
 | Test R² Score | 0.2684 |
 | Baseline MAE | 3.6459 |
 
-The Random Forest model performs better than the mean-prediction baseline.
+The final model performs better than the baseline model.
 
-## 🌟 Application Features
+## ✨ Application Features
 
 - Interactive student information form
-- Final mathematics grade prediction
+- Final grade prediction
 - Performance level classification
 - Grade visualization
 - Prediction history
@@ -136,7 +134,7 @@ python -m venv .venv
 
 ### 4. Activate the virtual environment
 
-Windows:
+For Windows:
 
 ```bash
 .venv\Scripts\activate
@@ -158,35 +156,29 @@ The application will open in your browser.
 
 ## 📌 Dataset Setup
 
-The dataset CSV is excluded from this repository.
+The original dataset CSV is not included in this repository.
 
-To run the training scripts:
-
-1. Obtain the UCI Student Performance dataset.
-2. Place the mathematics dataset inside a folder named `data`.
-3. Name the file `student-mat.csv`.
-
-Expected path:
+To run the training scripts, obtain the UCI Student Performance dataset and place the mathematics CSV file at:
 
 ```text
 data/student-mat.csv
 ```
 
-The saved model files are already included, so you can run the Streamlit application without retraining the model.
+The saved model files are included, so you can run the application without retraining the model.
 
 ## ⚠️ Limitations
 
 - The dataset contains only 395 student records.
 - The model has modest predictive performance.
 - Predictions are estimates and may differ from actual examination results.
-- The application should not be used as the sole basis for important academic decisions.
+- Predictions should not be used as the sole basis for important academic decisions.
 
 ## 🔮 Future Improvements
 
-- Experiment with additional machine learning algorithms.
+- Experiment with additional regression algorithms.
 - Improve model performance.
 - Increase dataset size.
-- Add more interactive visualizations.
+- Add interactive visualizations.
 - Deploy the application online.
 
 ## 👨‍💻 Author
